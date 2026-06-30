@@ -1,4 +1,4 @@
-# krelk_five_template
+# krelk_fivem_template
 
 Plantilla base para scripts de **FiveM con NUI en React + TypeScript + Vite + Tailwind**.
 Lista para clonar y empezar: incluye `fetchNui`, `useNuiEvent`, `misc`, un
@@ -14,7 +14,7 @@ comunicación Lua ↔ React.
 ## 📁 Estructura
 
 ```
-krelk_five_template/
+krelk_fivem_template/
 ├── fxmanifest.lua          # ui_page -> web/build/index.html
 ├── config.lua              # comando, keybind, debug
 ├── client/client.lua       # SendNUIMessage + RegisterNUICallback (ejemplos)
@@ -46,7 +46,7 @@ npm run build    # genera web/build/ -> esto es lo que carga FiveM
 ```
 
 Después de `npm run build`, copia/symlinkea la carpeta del recurso a tu server,
-añádelo con `ensure krelk_five_template` y en el juego escribe `/krelk`
+añádelo con `ensure krelk_fivem_template` y en el juego escribe `/krelk`
 (o pulsa la tecla del keybind) para abrir la UI.
 
 > El `.gitignore` excluye `web/build/`. Recuerda ejecutar `npm run build`
