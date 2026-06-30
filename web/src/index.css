@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  /* Sin selección de texto: se siente más como una UI de juego. */
+  user-select: none;
+}
+
+/* IMPRESCINDIBLE en FiveM: fondo transparente para ver el juego detrás.
+   Sin esto la UI tapa toda la pantalla con blanco. */
+body {
+  background: transparent !important;
+}
